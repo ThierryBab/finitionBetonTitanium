@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Coffrage Titanium | Coffrage, fondations et dalles structurales</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap">
+<style>
+:root{--bg:#f6f5f4;--sf:#fff;--ink:#1d1d1f;--mut:#65656b;--ln:#e4e2e0;--ac:#e63e8f;--ac2:#ff7ab8;--dk:#242424;--r:18px;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141414;--sf:#1d1d1e;--ink:#f3f2f1;--mut:#a1a1a8;--ln:#2c2c2e;--dk:#1a1a1a}}
+:root[data-theme="dark"]{--bg:#141414;--sf:#1d1d1e;--ink:#f3f2f1;--mut:#a1a1a8;--ln:#2c2c2e;--dk:#1a1a1a}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Manrope,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#1a1a1a;z-index:60}
+a{color:inherit}.w{max-width:1160px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:#1a1a1ad9;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:#f6f5f4;border-bottom:1px solid #ffffff14}
+header .w{display:flex;align-items:center;justify-content:space-between;height:70px;gap:18px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:14px;text-decoration:none}
+.logo b{color:var(--ac2);font-family:'Brush Script MT','Segoe Script',cursive;font-style:italic;font-size:25px;text-transform:none;letter-spacing:0;font-weight:400}
+nav{display:flex;gap:26px;align-items:center;font-size:14px;font-weight:500}
+nav a{text-decoration:none;opacity:.8;transition:opacity .2s}nav a:hover,nav a.on{opacity:1;color:var(--ac2)}
+.dd{position:relative}.dd>div{position:absolute;top:100%;left:-16px;padding-top:14px;display:none}
+.dd:hover>div,.dd:focus-within>div{display:block}
+.dd>div span{display:grid;background:#232323;border:1px solid #ffffff1f;border-radius:14px;padding:8px;min-width:230px}
+.dd>div a{padding:10px 14px;border-radius:8px;white-space:nowrap}.dd>div a:hover{background:#ffffff12}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--ac),#c92d78);color:#fff!important;text-decoration:none;font-weight:700;font-size:15px;padding:14px 28px;border-radius:999px;border:0;cursor:pointer;opacity:1!important;box-shadow:0 8px 24px -8px #e63e8f99;transition:transform .2s,box-shadow .2s;font-family:inherit}
+.btn:hover{transform:translateY(-2px)}.btn.s{padding:9px 20px;font-size:13px}.btn.g{background:transparent;box-shadow:none;border:1.5px solid #ffffff55;margin-left:10px}
+.bg{display:none;background:none;border:0;width:40px;height:40px;cursor:pointer;padding:9px}.bg i{display:block;height:2px;background:#fff;margin:6px 0;transition:.3s}
+.mm{position:fixed;inset:calc(70px + env(safe-area-inset-top,0px)) 0 0;background:#1a1a1a;z-index:49;padding:24px;display:grid;align-content:start;gap:4px;color:#fff}
+.mm a{font-size:24px;font-weight:700;text-decoration:none;padding:12px 0;border-bottom:1px solid #ffffff14}
+@media(max-width:900px){nav{display:none}.bg{display:block}.btn.g{margin:12px 0 0}}
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#1a1a1a,#2b2b2b);color:#f6f5f4;padding:clamp(90px,15vw,170px) 0 clamp(80px,11vw,120px)}
+.hero::before{content:"";position:absolute;inset:-50%;background:linear-gradient(#ffffff0d 1px,transparent 1px) 0 0/48px 48px,linear-gradient(90deg,#ffffff0d 1px,transparent 1px) 0 0/48px 48px;animation:pan 30s linear infinite}
+.hero::after{content:"";position:absolute;right:-8%;top:-20%;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,#e63e8f40,transparent 65%);animation:fl 9s ease-in-out infinite alternate}
+@keyframes pan{to{transform:translate(48px,48px)}}@keyframes fl{to{transform:translate(-60px,50px) scale(1.15)}}
+.hero svg.t{position:absolute;right:-40px;top:50%;margin-top:-250px;width:min(62vw,500px);opacity:.16;animation:rot 40s linear infinite;z-index:1}
+@keyframes rot{to{transform:rotate(360deg)}}
+.hero .w{position:relative;z-index:2}
+.kicker,.ey{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--ac);display:block;margin-bottom:16px}.kicker{color:var(--ac2)}
+h1{font-size:clamp(38px,7.5vw,80px);line-height:1.02;letter-spacing:-.03em;margin:0 0 24px;max-width:900px;font-weight:800}
+h1 .wd{display:inline-block;opacity:0;transform:translateY(40px);animation:up .8s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:calc(var(--i)*90ms)}
+h1 em{font-style:normal;background:linear-gradient(120deg,var(--ac2),var(--ac));-webkit-background-clip:text;background-clip:text;color:transparent}
+@keyframes up{to{opacity:1;transform:none}}
+.hero p{max-width:540px;font-size:19px;color:#c9c8c6;margin:0 0 34px}
+.pl{display:flex;flex-wrap:wrap;gap:12px;margin-top:56px}
+.pl a{flex:1 1 230px;text-decoration:none;background:#ffffff0d;border:1px solid #ffffff24;border-radius:var(--r);padding:18px 20px;font-size:14px;color:#c9c8c6;transition:.25s}
+.pl a:hover{background:#ffffff18;border-color:var(--ac2);transform:translateY(-3px)}.pl strong{display:block;color:#fff;font-size:16px}
+section{padding:clamp(64px,9vw,110px) 0}.alt{background:var(--sf);border-block:1px solid var(--ln)}
+h2{font-size:clamp(28px,4.6vw,46px);line-height:1.08;letter-spacing:-.025em;margin:0 0 14px;font-weight:800}
+.ld{color:var(--mut);max-width:580px;margin:0 0 48px}
+html.js .rv{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1)}html.js .rv.in{opacity:1;transform:none}
+.sg{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(28px,5vw,64px);align-items:center}
+@media(max-width:860px){.sg{grid-template-columns:1fr}}
+.stl{display:grid;gap:8px;margin-top:24px}
+.stl button{display:flex;gap:14px;text-align:left;align-items:center;background:none;border:1px solid var(--ln);border-radius:14px;padding:13px 16px;color:var(--ink);font:inherit;font-weight:600;font-size:16px;cursor:pointer;transition:.25s}
+.stl button span{color:var(--ac);font-size:13px;font-weight:700}.stl button.on{background:var(--sf);border-color:var(--ac);box-shadow:0 14px 30px -20px #e63e8f88}
+#sd{color:var(--mut);margin:16px 0 0;min-height:56px}
+.sv{width:100%;border-radius:var(--r);border:1px solid var(--ln);background:var(--sf);display:block}
+.sv g{transition:opacity .6s}.sv .conc{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);transition:transform 1.4s cubic-bezier(.3,.7,.2,1)}.sv .conc.on{transform:scaleY(1)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px}
+.card{display:block;text-decoration:none;background:var(--sf);border:1px solid var(--ln);border-radius:var(--r);overflow:hidden;transition:.25s}
+.card:hover{transform:translateY(-6px);border-color:var(--ac);box-shadow:0 24px 48px -24px #e63e8f66}
+.card .b{padding:24px 26px 28px}.card h3{font-size:23px;letter-spacing:-.02em;margin:0 0 8px}.card p{margin:0 0 14px;color:var(--mut);font-size:15.5px}
+.card .m{color:var(--ac);font-weight:700;font-size:14px}.card:hover .m{letter-spacing:.04em}
+.img{position:relative;aspect-ratio:16/11;background:linear-gradient(160deg,#8c8a87,#5a5856);overflow:hidden}
+.img::before{content:"";position:absolute;inset:0;background:var(--p)}.img::after{content:attr(data-l);position:absolute;left:14px;bottom:12px;font-size:12px;font-weight:700;color:#fff;background:#00000066;padding:3px 10px;border-radius:99px}
+.k0{--p:radial-gradient(#ffffff1a 1px,transparent 1.5px) 0 0/9px 9px,linear-gradient(transparent 55%,#0000004d)}
+.k1{--p:repeating-linear-gradient(90deg,transparent 0 58px,#00000033 58px 60px),repeating-linear-gradient(0deg,transparent 0 78px,#00000026 78px 80px),linear-gradient(transparent 50%,#0000004d)}
+.k2{background:linear-gradient(160deg,#3b3b3d,#242425);--p:linear-gradient(#e63e8f33 1px,transparent 1px) 0 0/26px 26px,linear-gradient(90deg,#e63e8f33 1px,transparent 1px) 0 0/26px 26px,radial-gradient(circle at 70% 30%,#e63e8f55,transparent 55%)}
+.mk{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.mk a{display:flex;justify-content:space-between;align-items:center;gap:10px;text-decoration:none;border:1px solid var(--ln);background:var(--sf);border-radius:var(--r);padding:22px 24px;font-weight:700;font-size:19px;transition:.25s}
+.mk a:hover{border-color:var(--ac);color:var(--ac)}.mk a span{transition:transform .25s}.mk a:hover span{transform:translateX(6px)}
+.pn{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;counter-reset:p;margin-bottom:36px}
+.pn div{counter-increment:p;border-top:3px solid var(--ac);padding-top:16px}.pn div::before{content:"0" counter(p);color:var(--ac);font-weight:800;font-size:13px}
+.pn h3{margin:6px 0;font-size:18px;line-height:1.3}.pn p{margin:0;color:var(--mut);font-size:15px}
+.q{font-size:clamp(20px,2.6vw,28px);line-height:1.35;letter-spacing:-.01em;border-left:4px solid var(--ac);padding-left:22px;margin:0 0 30px;max-width:760px;font-weight:700}
+.car{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:6px}.car::-webkit-scrollbar{display:none}
+.car>*{flex:0 0 min(78vw,340px);scroll-snap-align:start;border-radius:var(--r);cursor:pointer}.car .img{aspect-ratio:4/5}
+.ar{display:flex;gap:8px;margin-top:18px}.ar button{width:46px;height:46px;border-radius:50%;border:1px solid var(--ln);background:var(--sf);color:var(--ink);font-size:18px;cursor:pointer;transition:.2s}.ar button:hover{background:var(--ac);color:#fff;border-color:var(--ac)}
+.fl{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}.fl button{border:1px solid var(--ln);background:var(--sf);color:var(--ink);padding:8px 18px;border-radius:99px;font:inherit;font-size:14px;cursor:pointer}.fl button.on{background:var(--ac);border-color:var(--ac);color:#fff}
+.gl{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}.gl .img{aspect-ratio:1;border-radius:var(--r);cursor:pointer;transition:transform .25s}.gl .img:hover{transform:scale(1.02)}
+.tc{background:var(--sf);border:1px solid var(--ln);padding:26px;display:flex;flex-direction:column;gap:14px;cursor:default!important}
+.tc .pl2{width:54px;height:54px;border-radius:50%;background:var(--ac);display:grid;place-items:center;color:#fff}.tc p{margin:0;font-size:16px}.tc small{color:var(--mut)}
+.mp{position:relative;aspect-ratio:4/3;border-radius:var(--r);border:1px solid var(--ln);background:linear-gradient(var(--ln) 1px,transparent 1px) 0 0/40px 40px,linear-gradient(90deg,var(--ln) 1px,transparent 1px) 0 0/40px 40px,var(--sf);overflow:hidden}
+.mp i{position:absolute;width:12px;height:12px;border-radius:50%;background:var(--ac);transform:translate(-50%,-50%)}.mp i::after{content:"";position:absolute;inset:0;border-radius:50%;background:var(--ac);animation:pu 2.4s ease-out infinite}
+@keyframes pu{to{transform:scale(4);opacity:0}}.mp i.c{width:16px;height:16px;background:var(--ink)}
+.zl{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.zl span{background:var(--sf);border:1px solid var(--ln);border-radius:8px;padding:6px 14px;font-size:14px}
+.chat{background:var(--sf);border:1px solid var(--ln);border-radius:var(--r);padding:22px;min-height:230px;display:flex;flex-direction:column;gap:10px}
+.bb{max-width:88%;padding:12px 16px;border-radius:16px;font-size:15.5px;animation:up .4s forwards;opacity:0;transform:translateY(10px)}
+.bb.u{align-self:flex-end;background:var(--ac);color:#fff;border-bottom-right-radius:4px}.bb.a{background:var(--bg);border-bottom-left-radius:4px}
+.ty span{display:inline-block;width:7px;height:7px;margin:0 2px;border-radius:50%;background:var(--mut);animation:bn 1s infinite}.ty span:nth-child(2){animation-delay:.15s}.ty span:nth-child(3){animation-delay:.3s}
+@keyframes bn{50%{transform:translateY(-5px)}}
+.qs{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.qs button{border:1px solid var(--ln);background:var(--sf);color:var(--ink);border-radius:99px;padding:9px 16px;font:inherit;font-size:14px;cursor:pointer;text-align:left}.qs button:hover{border-color:var(--ac);color:var(--ac)}
+.cta{background:var(--dk);color:#f6f5f4;border-radius:28px;padding:clamp(34px,6vw,70px);display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,64px);position:relative;overflow:hidden}
+.cta::before{content:"";position:absolute;left:-100px;bottom:-140px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,#e63e8f33,transparent 65%)}.cta>*{position:relative}
+@media(max-width:820px){.cta{grid-template-columns:1fr}}.cta p{color:#b9b8b6}.cta a{color:var(--ac2)}
+form{display:grid;gap:12px}input,select,textarea{font:inherit;font-size:15px;padding:14px 16px;border-radius:12px;border:1px solid #ffffff26;background:#ffffff0f;color:#fff;width:100%}
+input::placeholder,textarea::placeholder{color:#8d8c8a}select option{color:#111}input:focus,select:focus,textarea:focus{outline:2px solid var(--ac)}textarea{min-height:100px;resize:vertical}
+.r{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:560px){.r{grid-template-columns:1fr}}#ok{display:none;font-size:14px;border-left:3px solid var(--ac);padding:6px 12px}
+.ph{padding:clamp(70px,10vw,120px) 0 50px;background:linear-gradient(160deg,#1a1a1a,#2d2d2d);color:#fff}.ph p{color:#c9c8c6;max-width:620px;font-size:19px;margin:0}
+.dt{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(28px,5vw,60px)}@media(max-width:860px){.dt{grid-template-columns:1fr}}
+.dt ul{padding:0;list-style:none;margin:16px 0 0}.dt li{padding:12px 0 12px 30px;border-bottom:1px solid var(--ln);position:relative}.dt li::before{content:"";position:absolute;left:0;top:19px;width:14px;height:14px;background:var(--ac);clip-path:polygon(50% 0,100% 100%,0 100%)}
+footer{background:#1a1a1a;color:#a9a9ad;font-size:14px;padding:56px 0 40px}footer .g{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:30px}@media(max-width:760px){footer .g{grid-template-columns:1fr 1fr}}
+footer h4{color:#fff;margin:0 0 12px;font-size:13px;letter-spacing:.1em;text-transform:uppercase}footer a{display:block;text-decoration:none;padding:3px 0}footer a:hover{color:var(--ac2)}
+.lb{position:fixed;inset:0;background:#000000e6;z-index:70;display:grid;place-items:center;padding:24px}.lb .img{width:min(90vw,720px);aspect-ratio:4/3;border-radius:var(--r)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}h1 .wd{opacity:1;transform:none}html.js .rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header><div class="w">
+<a class="logo" href="#accueil"><svg width="24" height="22" viewBox="0 0 24 22" fill="none" stroke="#fff" stroke-width="1.5"><path d="M12 2 22 20H2Z"/></svg><span>Coffrage <b>Titanium</b></span></a>
+<nav id="nv"><div class="dd"><a href="#accueil">Services ▾</a><div><span><a href="#dalles-monolithiques">Dalles monolithiques</a><a href="#murs-de-fondation">Murs de fondation</a><a href="#dalles-structurales">Dalles structurales</a></span></div></div><a href="#realisations">Réalisations</a><a href="#contact">Contact</a><a class="btn s" href="#contact">Soumission</a></nav>
+<button class="bg" id="bg" aria-label="Menu"><i></i><i></i></button>
+</div></header>
+<div class="mm" id="mm" hidden><a href="#accueil">Accueil</a><a href="#dalles-monolithiques">Dalles monolithiques</a><a href="#murs-de-fondation">Murs de fondation</a><a href="#dalles-structurales">Dalles structurales</a><a href="#realisations">Réalisations</a><a href="#contact">Soumission</a></div>
+
+<main>
+<div id="v-accueil">
+<div class="hero">
+<svg class="t" viewBox="0 0 100 90" fill="none" stroke="#fff" stroke-width=".6"><path d="M50 4 96 86H4Z"/></svg>
+<div class="w"><span class="kicker">Entrepreneur en coffrage</span>
+<h1><span class="wd" style="--i:0">Fondations</span> <span class="wd" style="--i:1">droites,</span> <span class="wd" style="--i:2"><em>dalles</em></span> <span class="wd" style="--i:3"><em>précises.</em></span></h1>
+<p>Dalles monolithiques, murs de fondation et dalles structurales : une équipe organisée, un échéancier clair, un béton coulé droit.</p>
+<a class="btn" href="#contact">Demander une soumission</a><a class="btn g" href="#realisations">Voir nos chantiers</a>
+<div class="pl"><a href="#contact"><strong>L’équipe</strong>Une équipe qui reste du début à la fin</a><a href="#contact"><strong>L’échéancier</strong>Une date annoncée, une date tenue</a><a href="#realisations"><strong>La finition</strong>Rien n’est laissé à moitié</a></div>
+</div></div>
+
+<section><div class="w"><div class="sg">
+<div class="rv"><span class="ey">Un chantier, du début à la fin</span><h2>Cinq étapes, zéro surprise.</h2><p id="sd"></p><div class="stl" id="stl"></div></div>
+<div class="rv"><svg class="sv" id="sv" viewBox="0 0 400 240">
+<rect width="400" height="240" fill="var(--bg)"/><circle cx="330" cy="50" r="22" fill="#e63e8f" opacity=".25"/>
+<g data-f="1"><rect y="190" width="400" height="50" fill="#4a4846"/><rect x="24" y="168" width="22" height="22" fill="#e63e8f"/><rect x="50" y="168" width="22" height="22" fill="#c92d78"/><rect x="37" y="146" width="22" height="22" fill="#c92d78"/></g>
+<rect class="conc" id="cn" x="140" y="100" width="120" height="90" fill="#9b9a98"/>
+<g data-f="2" data-t="4"><rect x="124" y="92" width="14" height="98" fill="#2e2e2e"/><rect x="262" y="92" width="14" height="98" fill="#2e2e2e"/><path d="M124 150 96 190M276 150l28 40" stroke="#e63e8f" stroke-width="3"/></g>
+<g data-f="3" data-t="3"><path d="M110 100H290" stroke="#e63e8f" stroke-width="2" stroke-dasharray="6 5"/><path d="M300 92l10 16h-20Z" fill="#e63e8f"/></g>
+<g data-f="5"><circle cx="200" cy="55" r="22" fill="#e63e8f"/><path d="M190 55l8 8 14-16" stroke="#fff" stroke-width="4" fill="none"/></g>
+</svg></div></div></div></section>
+
+<section class="alt"><div class="w">
+<span class="ey">Nos techniques</span><h2 class="rv">Trois ouvrages, une même exigence.</h2><p class="ld rv">Choisissez l’ouvrage qui correspond à votre projet pour en savoir plus.</p>
+<div class="cards" id="cards"></div>
+<div class="mk" style="margin-top:46px"><a class="rv" href="#contact">Résidentiel <span>→</span></a><a class="rv" href="#contact">Résidentiel lourd <span>→</span></a><a class="rv" href="#contact">Commercial et industriel <span>→</span></a></div>
+</div></section>
+
+<section><div class="w">
+<span class="ey">Avant de couler</span><h2 class="rv">Le meilleur endroit pour économiser, c’est le plan.</h2>
+<p class="q rv">Un détail réglé sur papier coûte beaucoup moins cher qu’un détail corrigé sur le chantier.</p>
+<div class="pn rv"><div><h3>Vous envoyez vos plans</h3><p>Sans plans, impossible de donner un prix ferme.</p></div><div><h3>On évalue et on soumet</h3><p>Nous repérons ce qui compliquera le chantier.</p></div><div><h3>On valide au besoin</h3><p>Un point à clarifier ? Nous contactons l’ingénieur ou l’architecte avant la coulée.</p></div><div><h3>Vous recevez un prix</h3><p>Une soumission détaillée, avec l’échéancier prévu.</p></div></div>
+<a class="btn" href="#contact">Faire regarder mes plans</a>
+</div></section>
+
+<section class="alt"><div class="w">
+<span class="ey">Nos chantiers</span><h2 class="rv">Sur le chantier.</h2><p class="ld rv">Photos à venir. Suivez-nous sur <a href="https://www.instagram.com/coffragetitanium/" style="color:var(--ac)">Instagram</a>.</p>
+<div class="car" id="car1"></div><div class="ar"><button data-c="car1" data-d="-1" aria-label="Précédent">←</button><button data-c="car1" data-d="1" aria-label="Suivant">→</button></div>
+<p style="margin:26px 0 0"><a class="btn" href="#realisations">Voir toutes les photos</a></p>
+</div></section>
+
+<section><div class="w">
+<span class="ey">Témoignages</span><h2 class="rv">Ce que disent nos clients.</h2><p class="ld rv">Exemples de texte à remplacer par de vrais témoignages.</p>
+<div class="car" id="car2"><div class="tc"><div class="pl2">▶</div><p>« [Témoignage client à venir] »</p><small>[Nom, type de projet]</small></div><div class="tc"><div class="pl2">▶</div><p>« [Témoignage client à venir] »</p><small>[Nom, type de projet]</small></div><div class="tc"><div class="pl2">▶</div><p>« [Témoignage client à venir] »</p><small>[Nom, type de projet]</small></div></div>
+<div class="ar"><button data-c="car2" data-d="-1" aria-label="Précédent">←</button><button data-c="car2" data-d="1" aria-label="Suivant">→</button></div>
+</div></section>
+
+<section class="alt"><div class="w"><div class="sg">
+<div class="rv"><span class="ey">Zones desservies</span><h2>Où travaillons-nous ?</h2><p class="ld" style="margin-bottom:0">Chaque point représente un chantier. La carte grandit avec nos projets.</p><div class="zl" id="zl"></div><p style="margin:22px 0 0"><a class="btn" href="#contact">Dites-nous où est votre chantier</a></p></div>
+<div class="mp rv" id="mp"></div></div></div></section>
+
+<section><div class="w"><div class="sg" style="align-items:start">
+<div class="rv"><span class="ey">Foire aux questions</span><h2>Posez-nous vos questions.</h2><p class="ld">Choisissez une question, nous répondons.</p><div class="qs" id="qs"></div></div>
+<div class="chat rv" id="ch" aria-live="polite"></div></div></div></section>
+
+<section style="padding-top:0"><div class="w"><div class="cta"><div><h2>Prêt à couler droit ?</h2><p>Envoyez vos plans : nous revenons vers vous avec un prix et un échéancier.</p><a class="btn" href="#contact">Demander une soumission</a></div><div style="align-self:center"><p>Téléphone : [à ajouter]<br>Courriel : <a href="mailto:info@coffragetitanium.com">info@coffragetitanium.com</a></p></div></div></div></section>
+</div>
+
+<div id="v-svc" hidden></div>
+
+<div id="v-realisations" hidden>
+<div class="ph"><div class="w"><span class="kicker">Réalisations</span><h1 style="font-size:clamp(34px,6vw,60px)">Nos chantiers en images.</h1><p>Photos à venir : en attendant, voici l’aperçu de la galerie.</p></div></div>
+<section><div class="w"><div class="fl" id="fl"></div><div class="gl" id="gl"></div></div></section>
+</div>
+
+<div id="v-contact" hidden>
+<div class="ph"><div class="w"><span class="kicker">Soumission</span><h1 style="font-size:clamp(34px,6vw,60px)">Parlons de votre projet.</h1><p>Décrivez votre chantier et joignez vos plans.</p></div></div>
+<section><div class="w"><div class="cta"><div><h2>Coordonnées</h2><p>Téléphone : [à ajouter]<br>Courriel : <a href="mailto:info@coffragetitanium.com">info@coffragetitanium.com</a><br>Instagram : <a href="https://www.instagram.com/coffragetitanium/">@coffragetitanium</a><br>Adresse : [à ajouter]<br>Heures : [à ajouter]</p></div>
+<form id="f"><div class="r"><input id="n" placeholder="Nom" required aria-label="Nom"><input id="t" type="tel" placeholder="Téléphone" aria-label="Téléphone"></div><input id="e" type="email" placeholder="Courriel" required aria-label="Courriel">
+<select id="p" aria-label="Type de projet"><option>Dalle monolithique</option><option>Mur de fondation</option><option>Dalle structurale</option><option>Autre</option></select>
+<textarea id="m" placeholder="Ville du chantier, dimensions, échéancier…" aria-label="Détails"></textarea><button class="btn" type="submit">Envoyer ma demande</button><div id="ok">Votre application de courriel s’ouvre avec le message prêt. Joignez-y vos plans.</div></form></div></div></section>
+</div>
+</main>
+
+<footer><div class="w"><div class="g"><div><div class="logo" style="color:#fff;margin-bottom:12px"><span>Coffrage <b>Titanium</b></span></div>Coffrage, fondations et dalles structurales.<br>[Adresse à ajouter]</div>
+<div><h4>Services</h4><a href="#dalles-monolithiques">Dalles monolithiques</a><a href="#murs-de-fondation">Murs de fondation</a><a href="#dalles-structurales">Dalles structurales</a></div>
+<div><h4>Entreprise</h4><a href="#realisations">Réalisations</a><a href="#contact">Soumission</a><a href="https://www.instagram.com/coffragetitanium/">Instagram</a></div>
+<div><h4>Contact</h4>[Téléphone]<br><a href="mailto:info@coffragetitanium.com">info@coffragetitanium.com</a></div></div>
+<p style="margin:34px 0 0;font-size:13px">© 2026 Coffrage Titanium · Licence RBQ : [à ajouter]</p></div></footer>
+
+<script>
+document.documentElement.classList.add("js");
+var $=function(i){return document.getElementById(i)},E=function(s){return[].slice.call(document.querySelectorAll(s))};
+var S={"dalles-monolithiques":{t:"Dalles monolithiques",k:0,s:"Dalle et empattement coulés en une seule opération.",i:"La dalle monolithique réunit la dalle et son empattement périphérique dans une même coulée. Elle convient aux bâtiments construits sans sous-sol.",l:["Garages et bâtiments accessoires","Maisons et annexes sur dalle","Petits bâtiments commerciaux ou industriels"],st:["Préparation du terrain et du lit granulaire","Coffrage périphérique selon les plans","Isolation et armature, selon les plans","Coulée et finition de la surface"]},
+"murs-de-fondation":{t:"Murs de fondation",k:1,s:"Semelles et murs coffrés avec précision.",i:"Les murs de fondation sont la base de tout le bâtiment. Un coffrage droit et d’aplomb limite les problèmes à long terme.",l:["Maisons avec sous-sol","Multilogements et projets de plus grande taille","Agrandissements et bâtiments commerciaux"],st:["Coffrage et coulée des semelles","Montage des panneaux de murs","Armature, ouvertures et retraits","Coulée, décoffrage et nettoyage"]},
+"dalles-structurales":{t:"Dalles structurales",k:2,s:"Planchers porteurs et dalles suspendues.",i:"Une dalle structurale porte dans le vide : elle est nécessaire dès qu’il y a un espace libre en dessous, comme un sous-sol, un stationnement ou un étage.",l:["Planchers au-dessus d’un sous-sol ou d’un garage","Stationnements souterrains","Dalles d’étage et structures porteuses"],st:["Lecture des plans d’ingénieur","Étaiement et coffrage du plancher","Armature selon les plans","Coulée et décoffrage au bon moment"]}};
+function img(k,l){return'<div class="img k'+k+'" data-l="'+l+'"></div>'}
+$("cards").innerHTML=Object.keys(S).map(function(h){var s=S[h];return'<a class="card rv" href="#'+h+'">'+img(s.k,"Photo à venir")+'<div class="b"><h3>'+s.t+'</h3><p>'+s.s+'</p><span class="m">En savoir plus →</span></div></a>'}).join("");
+var G=[["dalles-monolithiques","Dalle monolithique",0],["murs-de-fondation","Mur de fondation",1],["dalles-structurales","Dalle structurale",2],["equipe","Équipe",0],["murs-de-fondation","Mur de fondation",1],["dalles-monolithiques","Dalle monolithique",0],["dalles-structurales","Dalle structurale",2],["equipe","Équipe",1]];
+$("car1").innerHTML=G.map(function(g){return img(g[2],g[1])}).join("");
+var cats=[["all","Tout"],["dalles-monolithiques","Dalles monolithiques"],["murs-de-fondation","Murs de fondation"],["dalles-structurales","Dalles structurales"],["equipe","Équipe"]];
+$("fl").innerHTML=cats.map(function(c,i){return'<button data-f="'+c[0]+'"'+(i?'':' class="on"')+'>'+c[1]+'</button>'}).join("");
+function gl(f){$("gl").innerHTML=G.concat(G).filter(function(g){return f==="all"||g[0]===f}).map(function(g){return img(g[2],g[1])}).join("")}gl("all");
+$("fl").onclick=function(e){var b=e.target.closest("button");if(!b)return;E("#fl button").forEach(function(x){x.classList.remove("on")});b.classList.add("on");gl(b.dataset.f)};
+document.onclick=function(e){var b=e.target.closest(".ar button");if(b){var c=$(b.dataset.c);c.scrollBy({left:b.dataset.d*(c.clientWidth*.8),behavior:"smooth"});return}
+var im=e.target.closest(".car .img,.gl .img");if(im){var l=document.createElement("div");l.className="lb";l.innerHTML=im.outerHTML;l.onclick=function(){l.remove()};document.body.appendChild(l)}};
+document.addEventListener("keydown",function(e){var l=document.querySelector(".lb");if(e.key==="Escape"&&l)l.remove()});
+var ST=[["Le matériel arrive","Panneaux, étais et accessoires sont livrés et organisés sur le terrain."],["Le coffrage monte","Les panneaux sont installés selon vos plans et contreventés."],["On aligne","Niveaux, aplomb et dimensions sont vérifiés avant la coulée."],["Le béton coule","Le béton est livré et mis en place dans les coffrages."],["On finit","Décoffrage soigné, chantier propre, ouvrage prêt pour la suite."]],cur=1,au;
+$("stl").innerHTML=ST.map(function(s,i){return'<button data-n="'+(i+1)+'"><span>0'+(i+1)+'</span>'+s[0]+'</button>'}).join("");
+function step(n){cur=n;E("#sv g[data-f]").forEach(function(g){var f=+g.dataset.f,t=g.dataset.t?+g.dataset.t:9;g.style.opacity=n>=f&&n<=t?1:0});$("cn").classList.toggle("on",n>=4);
+E("#stl button").forEach(function(b,i){b.classList.toggle("on",i+1===n)});$("sd").textContent=ST[n-1][1]}
+$("stl").onclick=function(e){var b=e.target.closest("button");if(b){clearInterval(au);step(+b.dataset.n)}};step(1);au=setInterval(function(){step(cur%5+1)},4500);
+var Z=[["[Ville 1]",50,52,1],["[Ville 2]",30,34],["[Ville 3]",68,30],["[Ville 4]",72,62],["[Ville 5]",35,70],["[Ville 6]",55,22],["[Ville 7]",20,55]];
+$("mp").innerHTML=Z.map(function(z){return'<i class="'+(z[3]?"c":"")+'" style="left:'+z[1]+'%;top:'+z[2]+'%" title="'+z[0]+'"></i>'}).join("");
+$("zl").innerHTML=Z.map(function(z){return"<span>"+z[0]+"</span>"}).join("");
+var Q=[["Combien de temps pour mon coffrage ?","Le délai dépend de l’envergure du projet et de notre calendrier. Envoyez vos plans : la soumission contient un échéancier réaliste."],["Combien coûte un coffrage ?","Chaque projet est soumissionné à partir de vos plans. Le type d’ouvrage, l’accès au terrain et l’échéancier font varier le prix."],["Faut-il des plans avant de vous contacter ?","Non, vous pouvez nous écrire à n’importe quelle étape. Une soumission chiffrée exige toutefois des plans."],["Dalle structurale ou dalle sur sol ?","Une dalle sur sol repose sur le terrain. Une dalle structurale porte dans le vide, par exemple au-dessus d’un sous-sol."],["Travaillez-vous l’hiver ?","Contactez-nous avec les détails de votre projet : nous confirmerons ce qui est possible selon la saison."]];
+$("qs").innerHTML=Q.map(function(q,i){return'<button data-q="'+i+'">'+q[0]+'</button>'}).join("");
+function bub(c,h){var d=document.createElement("div");d.className="bb "+c;d.innerHTML=h;$("ch").appendChild(d);return d}
+bub("a","Bonjour ! Choisissez une question à gauche.");var tm;
+$("qs").onclick=function(e){var b=e.target.closest("button");if(!b)return;clearTimeout(tm);var q=Q[+b.dataset.q];$("ch").innerHTML="";bub("u",q[0]);var t=bub("a ty","<span></span><span></span><span></span>");tm=setTimeout(function(){t.remove();bub("a",q[1])},800)};
+$("f").onsubmit=function(e){e.preventDefault();var v=function(i){return $(i).value};$("ok").style.display="block";location.href="mailto:info@coffragetitanium.com?subject="+encodeURIComponent("Demande de soumission - "+v("p"))+"&body="+encodeURIComponent("Nom : "+v("n")+"\nTéléphone : "+v("t")+"\nCourriel : "+v("e")+"\nProjet : "+v("p")+"\n\n"+v("m"))};
+var io=window.IntersectionObserver?new IntersectionObserver(function(a){a.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:.12}):null;
+function rv(){E(".rv:not(.in)").forEach(function(e){io?io.observe(e):e.classList.add("in")})}
+function svc(h){var s=S[h];$("v-svc").innerHTML='<div class="ph"><div class="w"><span class="kicker">Nos techniques</span><h1 style="font-size:clamp(34px,6vw,60px)">'+s.t+'</h1><p>'+s.s+'</p></div></div><section><div class="w"><div class="dt"><div><span class="ey">Le principe</span><h2 class="rv">'+s.t+'</h2><p class="rv" style="color:var(--mut)">'+s.i+'</p><h3 style="margin:30px 0 0">Pour quels projets ?</h3><ul>'+s.l.map(function(x){return"<li>"+x+"</li>"}).join("")+'</ul></div><div>'+img(s.k,"Photo à venir")+'<h3 style="margin:28px 0 0">Notre déroulement</h3><ul>'+s.st.map(function(x){return"<li>"+x+"</li>"}).join("")+'</ul></div></div><p style="margin:46px 0 0"><a class="btn" href="#contact">Demander une soumission</a></p></div></section>'}
+function go(){var h=location.hash.slice(1),v=S[h]?"svc":(h==="realisations"||h==="contact")?h:"accueil";if(S[h])svc(h);
+["accueil","svc","realisations","contact"].forEach(function(x){$("v-"+x).hidden=x!==v});$("mm").hidden=true;
+E("nav a").forEach(function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+h)});scrollTo(0,0);rv()}
+$("bg").onclick=function(){$("mm").hidden=!$("mm").hidden};addEventListener("hashchange",go);go();
+setTimeout(function(){E(".rv").forEach(function(e){if(e.getBoundingClientRect().top<innerHeight)e.classList.add("in")})},50);
+</script>
+</body>
+</html>
