@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<!-- Coffrage Titanium · version 1.2.3 · 2026-12-06 -->
-<meta name="version" content="1.2.3">
+<!-- Coffrage Titanium · version 1.2.4 · 2026-12-06 -->
+<meta name="version" content="1.2.4">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Coffrage Titanium | Coffrage, fondations et dalles structurales</title>
@@ -187,7 +187,7 @@ h2.uc{text-transform:uppercase;font-size:clamp(28px,4.2vw,48px);line-height:1.05
 
 
 
-.zlv{position:absolute;inset:0;z-index:0}.zmap.live{background:#e9e8e6}.zmap.live>i,.zmap.live>b{display:none}
+.zmap .zlv{position:absolute!important;inset:0;width:100%;height:100%;z-index:0}.zmap.live{background:#e9e8e6}.zmap.live>i,.zmap.live>b{display:none}
 .zlv .maplibregl-canvas{filter:grayscale(1) contrast(1.04) brightness(.98)}
 @media(prefers-color-scheme:dark){.zmap.live{background:#1d1a1a}.zlv .maplibregl-canvas{filter:invert(1) hue-rotate(180deg) grayscale(.7) brightness(.8) contrast(1.05)}}
 .zlv .mk{width:0;height:0}.zlv .mk i{position:absolute;left:0;top:0;width:13px;height:13px;border-radius:50%;background:var(--ac);transform:translate(-50%,-50%);border:2px solid #fff;box-shadow:0 4px 12px #0006;cursor:pointer;transition:transform .2s}
@@ -408,12 +408,6 @@ html{overflow-x:hidden}
 <div class="rv"><ol class="tlx"><li><span class="nd"></span><div class="tlc"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg></span><div><h3>Vous envoyez vos plans</h3><p>Sans plans, impossible de donner un prix ferme.</p></div></div></li><li><span class="nd"></span><div class="tlc"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.2-4.2"/></svg></span><div><h3>On évalue et on soumet</h3><p>Nous repérons ce qui compliquera le chantier avant même de commencer.</p></div></div></li><li><span class="nd"></span><div class="tlc"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span><div><h3>Un point à clarifier ? On appelle</h3><p>Nous contactons l’ingénieur ou l’architecte : ce qui cloche se règle avant de couler, pas après.</p></div></div></li><li><span class="nd"></span><div class="tlc"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg></span><div><h3>Vous recevez un prix</h3><p>Une soumission détaillée, avec l’échéancier prévu.</p></div></div></li></ol><a class="btn" href="#soumission">Faire regarder mes plans</a></div>
 </div></div></section>
 
-<section><div class="w">
-<span class="ey">Nos chantiers</span><h2 class="rv">Sur le chantier.</h2><p class="ld rv">Quelques-uns de nos derniers chantiers. Plus de photos sur <a href="https://www.instagram.com/coffragetitanium/" style="color:var(--ac)">Instagram</a>.</p>
-<div class="car" id="car1"></div><div class="ar"><button data-c="car1" data-d="-1" aria-label="Précédent">←</button><button data-c="car1" data-d="1" aria-label="Suivant">→</button></div>
-<p style="margin:26px 0 0"><a class="btn" href="#realisations">Voir toutes les photos</a></p>
-</div></section>
-
 <section><div class="w"><span class="ey">Zones desservies</span><h2 class="rv">Où travaillons-nous ?</h2><p class="ld rv">29 villes desservies. Plus loin ? Écrivez-nous.</p><div id="zh"></div></div></section>
 
 <section class="alt"><div class="w"><div class="fq">
@@ -473,7 +467,6 @@ var S={"dalles-monolithiques":{t:"Dalles monolithiques",k:0,p:"dalle-isolee.jpg"
 var TK=["dalles-monolithiques","murs-de-fondation","dalles-structurales"];
 $("cards").innerHTML=TK.map(function(h,i){var q=S[h];return'<a class="tk rv'+(i?'':' tk1')+'" href="#'+h+'"><span class="bgp" style="background-image:url(img/'+(i?q.p:"dalle-isolee-xl.jpg")+')"></span><span class="no">0'+(i+1)+'</span><span class="tb"><h3>'+q.t+'</h3><p>'+q.s+'</p><span class="m">En savoir plus <b>→</b></span></span></a>'}).join("");
 var G=[["dalles-monolithiques","Dalle monolithique isolée",0,"dalle-isolee.jpg"],["murs-de-fondation","Mur de fondation",1,"mur-fondation.jpg"],["dalles-structurales","Dalle structurale",2,"dalle-structurale.jpg"],["equipe","Coulée de dalle",0,"coulee-equipe.jpg"],["murs-de-fondation","Coffrage de mur",1,"mur-coffre.jpg"],["dalles-monolithiques","Dalle résidentielle",0,"dalle-residentielle.jpg"],["dalles-structurales","Étaiement",2,"etaiement.jpg"],["dalles-structurales","Armature de dalle",2,"armature-dalle.jpg"],["dalles-monolithiques","Dalle à plancher chauffant",0,"chauffant.jpg"],["equipe","Coulée au camion",0,"camion.jpg"],["murs-de-fondation","Semelles",1,"semelles.jpg"],["dalles-structurales","Dalle industrielle",2,"commercial.jpg"],["dalles-structurales","Dalle sur étais",2,"dalle-batiment.jpg"],["murs-de-fondation","Mur et dalle",1,"mur-roche.jpg"]];
-$("car1").innerHTML=G.map(function(g){return img(g[2],g[1],g[3])}).join("");
 var cats=[["all","Tout"],["dalles-monolithiques","Dalles monolithiques"],["murs-de-fondation","Murs de fondation"],["dalles-structurales","Dalles structurales"],["equipe","Équipe"]];
 $("fl").innerHTML=cats.map(function(c,i){return'<button data-f="'+c[0]+'"'+(i?'':' class="on"')+'>'+c[1]+'</button>'}).join("");
 function gl(f){$("gl").innerHTML=G.filter(function(g){return f==="all"||g[0]===f}).map(function(g){return img(g[2],g[1],g[3])}).join("")}gl("all");
@@ -494,6 +487,22 @@ var x0=null;vw.addEventListener("touchstart",function(e){x0=e.touches[0].clientX
 sl.addEventListener("mouseenter",function(){sl.classList.add("ps");clearTimeout(tm)});sl.addEventListener("mouseleave",function(){sl.classList.remove("ps");clearTimeout(tm);tm=setTimeout(function(){go2(cur+1,1)},AP)});
 document.addEventListener("keydown",function(e){if(!sl.matches(":hover"))return;if(e.key==="ArrowRight")go2(cur+1,1);if(e.key==="ArrowLeft")go2(cur-1,-1)});
 go2(0,1);
+/* hero iso animation */
+var iso=$("iso");if(iso){function P(x,y,z){return[(280+(x-y)*34*.866).toFixed(1),(150+(x+y)*34*.5-z*34).toFixed(1)]}
+function pl(pts,c,ex){return'<path class="'+c+'" pathLength="1" '+(ex||"")+' d="M'+pts.map(function(p){return P(p[0],p[1],p[2]).join(" ")}).join("L")+'"/>'}
+var W=7,D=5,H=.7,h="<defs><linearGradient id=\"cg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#bdbab6\"/><stop offset=\"1\" stop-color=\"#8d8a86\"/></linearGradient></defs>";
+var g="";for(var i=0;i<=W;i++)g+=pl([[i,0,0],[i,D,0]],"ln1");for(var j=0;j<=D;j++)g+=pl([[0,j,0],[W,j,0]],"ln1");
+h+='<g opacity=".55">'+g+'</g>';
+var base=[[0,0,0],[W,0,0],[W,D,0],[0,D,0],[0,0,0]];
+h+=pl([[0,D,0],[0,D,H],[0,0,H],[W,0,H]],"fm");h+=pl([[0,D,H],[W,D,H],[W,0,H]],"fm");h+=pl([[W,0,0],[W,0,H]],"fm");h+=pl([[W,D,0],[W,D,H]],"fm");h+=pl([[0,0,0],[0,0,H]],"fm");
+for(var i=1;i<W;i++)h+=pl([[i,.15,H*.5],[i,D-.15,H*.5]],"rb");for(var j=1;j<D;j++)h+=pl([[.15,j,H*.5+.12],[W-.15,j,H*.5+.12]],"rb");
+function poly(p,c){return'<path class="'+c+'" d="M'+p.map(function(q){return P(q[0],q[1],q[2]).join(" ")}).join("L")+'Z"/>'}
+h+='<g class="cs">'+poly([[0,D,0],[W,D,0],[W,D,H],[0,D,H]],"")+'</g>';
+h=h.replace('<g class="cs"><path class="" d','<g class="cs"><path fill="#6f6c69" d');
+h+='<g class="cs"><path fill="#57544f" d="M'+[[W,0,0],[W,D,0],[W,D,H],[W,0,H]].map(function(q){return P(q[0],q[1],q[2]).join(" ")}).join("L")+'Z"/></g>';
+h+=poly([[0,0,H],[W,0,H],[W,D,H],[0,D,H]],"cn");
+iso.innerHTML=h;
+var sc=document.querySelector(".h2sc");if(sc&&matchMedia("(hover:hover)").matches&&!matchMedia("(prefers-reduced-motion:reduce)").matches)$("hero").addEventListener("mousemove",function(e){var r=$("hero").getBoundingClientRect();sc.style.setProperty("--ry",((e.clientX-r.left)/r.width-.5)*10+"deg");sc.style.setProperty("--rx",-((e.clientY-r.top)/r.height-.5)*8+"deg")})}
 })();
 var Z=[["Sainte-Anne-des-Plaines",45.76,-73.82],["Laval",45.60,-73.72],["Terrebonne",45.70,-73.64],["Saint-Jérôme",45.78,-74.00],["Sainte-Adèle",45.95,-74.13],["Lachute",45.65,-74.33],["Joliette",46.02,-73.44],["Rawdon",46.05,-73.72],["Mont-Tremblant",46.12,-74.59],["Mont-Laurier",46.55,-75.50],["Saint-Sauveur",45.89,-74.17],["Blainville",45.67,-73.88],["Sainte-Thérèse",45.64,-73.85],["Rosemère",45.64,-73.80],["Saint-Eustache",45.56,-73.90],["Saint-Joseph-du-Lac",45.53,-74.00],["Repentigny",45.74,-73.45],["Mascouche",45.75,-73.60],["L’Assomption",45.83,-73.43],["Saint-Lin-Laurentides",45.85,-73.76],["Saint-Charles-Borromée",46.04,-73.47],["Berthierville",46.08,-73.18],["Saint-Donat",46.32,-74.22],["Saint-Côme",46.26,-73.78],["Val-David",46.03,-74.21],["Sainte-Julienne",45.97,-73.72],["Sainte-Anne-des-Lacs",45.85,-74.13],["Prévost",45.87,-74.08],["Mirabel",45.65,-74.08]];
 function zones(id){var el=$(id);el.innerHTML='<div class="zw"><div class="mp zmap rv"><div class="zlv"></div>'+Z.map(function(z,i){return'<i data-i="'+i+'" data-n="'+z[0]+'" style="left:'+((z[2]+75.75)/2.75*100).toFixed(1)+'%;top:'+((46.75-z[1])/1.4*100).toFixed(1)+'%"></i>'}).join("")+'<b style="left:'+((-73.57+75.75)/2.75*100)+'%;top:'+((46.75-45.5)/1.4*100)+'%">Montréal</b></div><div class="rv"><ul class="zc">'+Z.map(function(z,i){return'<li data-i="'+i+'">'+z[0]+'</li>'}).join("")+'</ul><p style="margin:22px 0 0"><a class="btn" href="#soumission">Confirmer ma ville</a></p><p class="zat" hidden>Fond de carte : <a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a> · © <a href="https://openmaptiles.org/" target="_blank" rel="noopener">OpenMapTiles</a> · données © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">contributeurs OpenStreetMap</a></p></div></div>';live(el);
