@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /finitionBetonTitanium/merci/
+
+Sitemap: https://thierrybab.github.io/finitionBetonTitanium/sitemap.xml
