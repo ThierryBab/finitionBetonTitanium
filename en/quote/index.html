@@ -614,7 +614,7 @@ $("mm").addEventListener("click",function(e){if(e.target.closest("a"))menu(false
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!$("mm").hidden)menu(false)});
 
 /* ===== Suivi publicitaire (désactivé tant que les identifiants sont vides) ===== */
-var TRK={ga:"",gads:"",gadsLead:"",pixel:""};
+var TRK={ga:"G-PZXYFNMMMM",gads:"AW-17532975160",gadsLead:"",pixel:""};
 (function(){try{var q=new URLSearchParams(location.search),sv={};["gclid","fbclid","utm_source","utm_medium","utm_campaign","utm_term","utm_content"].forEach(function(k){if(q.get(k))sv[k]=q.get(k)});if(Object.keys(sv).length)sessionStorage.setItem("cts",JSON.stringify(sv))}catch(e){}})();
 function trkSrc(){try{var o=JSON.parse(sessionStorage.getItem("cts")||"{}");return Object.keys(o).map(function(k){return k+"="+o[k]}).join(" | ")+(document.referrer?(Object.keys(o).length?" | ":"")+"ref="+document.referrer:"")}catch(e){return""}}
 var tkOn=0;
